@@ -1,0 +1,76 @@
+.testimonial {
+  background: #f5f7fa;
+  padding: 50px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-container {
+  width: 1002px;
+  max-width: 100%;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Image */
+.testimonial-image img {
+  width: 220px;
+  border-radius: 10px;
+}
+
+/* Content */
+.testimonial-content {
+  flex: 1;
+}
+
+/* Text */
+.testimonial-text {
+  color: #717171;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Name */
+.testimonial-name {
+  margin-top: 15px;
+  color: #28cb8b;
+  font-weight: 600;
+}
+
+/* Role */
+.testimonial-role {
+  font-size: 13px;
+  color: #717171;
+  margin-bottom: 15px;
+}
+
+/* Logos */
+.testimonial-logos {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.testimonial-logos img {
+  height: 30px;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.testimonial-logos img:hover {
+  opacity: 1;
+}
+
+/* CTA */
+.testimonial-cta {
+  color: #28cb8b;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.testimonial-cta span:hover {
+  text-decoration: underline;
+}

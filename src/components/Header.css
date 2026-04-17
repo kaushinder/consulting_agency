@@ -1,0 +1,71 @@
+/* Header container */
+.header {
+  background: #ffffff;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Inner container */
+.header-container {
+  width: 1002px;
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo section */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #263238;
+}
+
+/* Navigation */
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  color: #717171;
+  font-weight: 500;
+}
+
+.nav-list li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-list li:hover {
+  color: #28cb8b;
+}
+
+/* Button */
+.register-btn {
+  background-color: #28cb8b;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background-color: #1faa70;
+}

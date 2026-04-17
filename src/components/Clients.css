@@ -1,0 +1,50 @@
+.clients {
+  background: #ffffff;
+  padding: 60px 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* Container */
+.clients-container {
+  width: 1002px;
+  max-width: 100%;
+  text-align: center;
+}
+
+/* Heading */
+.clients-container h2 {
+  font-size: 28px;
+  color: #4d4d4d;
+  font-weight: 600;
+}
+
+.clients-container p {
+  color: #717171;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Logos row */
+.clients-logos {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Logo images */
+.clients-logos img {
+  height: 40px;
+  object-fit: contain;
+  opacity: 0.8;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.clients-logos img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
